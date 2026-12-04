@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>INK//ARENA</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <canvas id="game" aria-label="INK ARENA game"></canvas>
+
+    <div id="hud">
+      <div class="team-bars">
+        <div class="team team-blue"><span>チーム青</span><b id="blue-score">0%</b></div>
+        <div class="team team-pink"><span>チーム桃</span><b id="pink-score">0%</b></div>
+      </div>
+      <div id="timer">3:00</div>
+      <div id="crosshair"><i></i><i></i></div>
+      <div id="ink-meter">
+        <div id="ink-fill"></div>
+        <span id="ink-label">100</span>
+      </div>
+      <div id="score-feed"></div>
+      <div id="minimap"><canvas id="map"></canvas></div>
+      <div id="touch-controls" aria-hidden="true">
+        <div id="move-stick" class="touch-stick">
+          <div id="move-knob"></div>
+        </div>
+        <div id="look-zone"></div>
+        <button id="fire-button" type="button" aria-label="インク射撃">
+          <span>SHOOT</span>
+        </button>
+      </div>
+    </div>
+
+    <div id="start-screen">
+      <div class="logo">
+        <span>INK</span><b>//</b><span>ARENA</span>
+      </div>
+      <p>アリーナ塗りバトル</p>
+      <button id="start-button">バトル開始</button>
+      <div class="controls">
+        <span><kbd>WASD</kbd> 移動</span>
+        <span><kbd>マウス</kbd> 視点</span>
+        <span><kbd>クリック</kbd> インク射撃</span>
+      </div>
+    </div>
+
+    <div id="result-screen" class="hidden">
+      <div id="result-title">勝利！</div>
+      <div id="result-detail"></div>
+      <button id="restart-button">もう一度</button>
+    </div>
+
+    <script src="game.js"></script>
+  </body>
+</html>
